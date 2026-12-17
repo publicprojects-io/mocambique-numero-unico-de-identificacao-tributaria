@@ -1,6 +1,6 @@
 .{
     .name = .mocambique_numero_unico_de,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xcf011d910c452a9f, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

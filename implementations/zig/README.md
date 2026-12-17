@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `mocambique_numero_unico_de_identificacao_tributaria`:
 
 ```sh
-zig fetch --save=mocambique_numero_unico_de_identificacao_tributaria https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria/releases/download/implementations/zig/v0.1.0/mocambique-numero-unico-de-identificacao-tributaria-with-zig-0.1.0.tar.gz
+zig fetch --save=mocambique_numero_unico_de_identificacao_tributaria https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria/releases/download/implementations/zig/v0.1.1/mocambique-numero-unico-de-identificacao-tributaria-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

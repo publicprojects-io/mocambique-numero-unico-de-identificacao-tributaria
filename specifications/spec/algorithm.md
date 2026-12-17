@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Single Tax Identification Number (NUIT) (Mozambique)"
 identifier: mocambique-numero-unico-de-identificacao-tributaria
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -161,5 +161,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `mocambique-numero-unico-de-identificacao-tributaria` of `generator/defs/mocambique-numero-unico-de-identificacao-tributaria/defs/rust.rs` in the Rust
+The reference implementation is section `mocambique-numero-unico-de-identificacao-tributaria` of `mocambique-numero-unico-de-identificacao-tributaria/defs/rust.rs` in the Rust
 generator, emitted as the crate [`mocambique-numero-unico-de-identificacao-tributaria`](https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria/tree/main/implementations/rust).

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "publicprojects-mocambique-numero-unico-de-identificacao-tributaria"
-version = "0.1.0"
+version = "0.1.1"
 description = "Validate the Single Tax Identification Number (NUIT) of Mozambique: format, embedded date and check digit where published."
 readme = "README.md"
 requires-python = ">=3.10"

@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:mocambique_numero_unico_de_identificacao_tributaria, "~> 0.1.0"}
+    {:mocambique_numero_unico_de_identificacao_tributaria, "~> 0.1.1"}
   ]
 end
 ```

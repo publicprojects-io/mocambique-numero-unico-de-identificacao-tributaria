@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::mocambique_n
 include(FetchContent)
 FetchContent_Declare(mocambique_numero_unico_de_identificacao_tributaria
   GIT_REPOSITORY https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(mocambique_numero_unico_de_identificacao_tributaria)
 target_link_libraries(your_target PRIVATE publicprojects::mocambique_numero_unico_de_identificacao_tributaria)

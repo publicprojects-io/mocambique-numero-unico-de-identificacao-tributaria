@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/mocambique-numero-unico-de-identificacao-tributaria-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Single Tax Identification Number (NUIT) of Mozambique: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

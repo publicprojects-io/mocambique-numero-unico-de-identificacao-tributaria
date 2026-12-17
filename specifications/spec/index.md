@@ -1,7 +1,7 @@
 ---
 title: "Specification: Single Tax Identification Number (NUIT) (Mozambique)"
 identifier: mocambique-numero-unico-de-identificacao-tributaria
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Single Tax Identification Number (NUIT) — Número Único de Identificação Tributária (NUIT) |
 | Country | Mozambique (Moçambique), ISO 3166 code `MZ` |
 | Slug | `mocambique-numero-unico-de-identificacao-tributaria` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`mocambique-numero-unico-de-identificacao-tributaria`](https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria/tree/main/implementations/rust) (Rust) |
 

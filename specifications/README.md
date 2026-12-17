@@ -1,7 +1,7 @@
 ---
 title: "mocambique-numero-unico-de-identificacao-tributaria-with-specifications"
 identifier: mocambique-numero-unico-de-identificacao-tributaria
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
