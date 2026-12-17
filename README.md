@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/mocambique-numero-unico-de-identificacao-tributaria-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/mocambique-numero-unico-de-identificacao-tributaria-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/mocambique-numero-unico-de-identificacao-tributaria-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number](https://en.wikipedia.org/wiki/National_identification_number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`mocambique-numero-unico-de-identificacao-tributaria-c`](mocambique-numero-unico-de-identificacao-tributaria-c/) | [README](mocambique-numero-unico-de-identificacao-tributaria-c/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-c/spec/index.md) |
-| C++ | [`mocambique-numero-unico-de-identificacao-tributaria-cpp`](mocambique-numero-unico-de-identificacao-tributaria-cpp/) | [README](mocambique-numero-unico-de-identificacao-tributaria-cpp/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-cpp/spec/index.md) |
-| C# | [`mocambique-numero-unico-de-identificacao-tributaria-csharp`](mocambique-numero-unico-de-identificacao-tributaria-csharp/) | [README](mocambique-numero-unico-de-identificacao-tributaria-csharp/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-csharp/spec/index.md) |
-| Elixir | [`mocambique-numero-unico-de-identificacao-tributaria-elixir`](mocambique-numero-unico-de-identificacao-tributaria-elixir/) | [README](mocambique-numero-unico-de-identificacao-tributaria-elixir/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-elixir/spec/index.md) |
-| Go | [`mocambique-numero-unico-de-identificacao-tributaria-go`](mocambique-numero-unico-de-identificacao-tributaria-go/) | [README](mocambique-numero-unico-de-identificacao-tributaria-go/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-go/spec/index.md) |
-| Java | [`mocambique-numero-unico-de-identificacao-tributaria-java`](mocambique-numero-unico-de-identificacao-tributaria-java/) | [README](mocambique-numero-unico-de-identificacao-tributaria-java/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-java/spec/index.md) |
-| JavaScript | [`mocambique-numero-unico-de-identificacao-tributaria-javascript`](mocambique-numero-unico-de-identificacao-tributaria-javascript/) | [README](mocambique-numero-unico-de-identificacao-tributaria-javascript/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-javascript/spec/index.md) |
-| Kotlin | [`mocambique-numero-unico-de-identificacao-tributaria-kotlin`](mocambique-numero-unico-de-identificacao-tributaria-kotlin/) | [README](mocambique-numero-unico-de-identificacao-tributaria-kotlin/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-kotlin/spec/index.md) |
-| PHP | [`mocambique-numero-unico-de-identificacao-tributaria-php`](mocambique-numero-unico-de-identificacao-tributaria-php/) | [README](mocambique-numero-unico-de-identificacao-tributaria-php/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-php/spec/index.md) |
-| Python | [`mocambique-numero-unico-de-identificacao-tributaria-python`](mocambique-numero-unico-de-identificacao-tributaria-python/) | [README](mocambique-numero-unico-de-identificacao-tributaria-python/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-python/spec/index.md) |
-| Ruby | [`mocambique-numero-unico-de-identificacao-tributaria-ruby`](mocambique-numero-unico-de-identificacao-tributaria-ruby/) | [README](mocambique-numero-unico-de-identificacao-tributaria-ruby/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-ruby/spec/index.md) |
-| Rust | [`mocambique-numero-unico-de-identificacao-tributaria-rust`](mocambique-numero-unico-de-identificacao-tributaria-rust/) | [README](mocambique-numero-unico-de-identificacao-tributaria-rust/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-rust/spec/index.md) |
-| Swift | [`mocambique-numero-unico-de-identificacao-tributaria-swift`](mocambique-numero-unico-de-identificacao-tributaria-swift/) | [README](mocambique-numero-unico-de-identificacao-tributaria-swift/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-swift/spec/index.md) |
-| TypeScript | [`mocambique-numero-unico-de-identificacao-tributaria-typescript`](mocambique-numero-unico-de-identificacao-tributaria-typescript/) | [README](mocambique-numero-unico-de-identificacao-tributaria-typescript/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-typescript/spec/index.md) |
-| Zig | [`mocambique-numero-unico-de-identificacao-tributaria-zig`](mocambique-numero-unico-de-identificacao-tributaria-zig/) | [README](mocambique-numero-unico-de-identificacao-tributaria-zig/README.md) | [spec](mocambique-numero-unico-de-identificacao-tributaria-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria`](https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria),
+administered by the `publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

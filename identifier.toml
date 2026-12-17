@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "mocambique-numero-unico-de-identificacao-tributaria"
+crate = "mocambique-numero-unico-de-identificacao-tributaria"
+owner_team = "publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Moçambique"
+name_en = "Mozambique"
+iso = "MZ"
+
+[identifier]
+name = "Número Único de Identificação Tributária (NUIT)"
+name_en = "Single Tax Identification Number (NUIT)"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Nine digits issued by the Tax Authority of Mozambique (AT): a taxpayer-type digit, a seven-digit serial and a Modulus-11 check digit with weights 8 9 4 5 6 7 8 9, a remainder of 10 written as 1. The Tax Authority does not publish the algorithm; it is derived from issued numbers."
+where_found = "Printed on the NUIT card issued by the Tax Authority, and on invoices, contracts and procurement notices."
+format = "Nine digits issued by the Tax Authority of Mozambique (AT): a taxpayer-type digit, a seven-digit serial and a Modulus-11 check digit with weights 8 9 4 5 6 7 8 9, a remainder of 10 written as 1. The Tax Authority does not publish the algorithm; it is derived from issued numbers."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"
